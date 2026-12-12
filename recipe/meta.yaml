@@ -3,7 +3,7 @@
 
 package:
   name: r-matrixcalc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0bc7d2f11f62d8b1969474defe27c924a243ccba0c856d585f317f6caa07f326
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
